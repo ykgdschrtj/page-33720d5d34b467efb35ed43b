@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "5179fa6ed2e85c82616faa02",
+  "owner": "ykgdschrtj",
+  "repo": "page-33720d5d34b467efb35ed43b",
+  "title": "林北网络",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "33720d5d34b467efb35ed43b",
+      "a": "林北网络",
+      "b": "",
+      "entity": "林北网络",
+      "brand": "林北网络",
+      "separator": "",
+      "path": "index.html",
+      "hash": "82b6da50f115fd73b3aff4866d6d16b8fa885b55133298e4481b10630eff286c",
+      "content": {
+        "keyword1": "林北网络",
+        "keyword2": "",
+        "primary_entity": "林北网络",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "林北网络专注提供高品质网络加速服务。以深海蓝的沉稳和琥珀的明亮，重塑数据流动的质感。专线优化，多端支持，按需选择套餐。",
+          "AI_DESCRIPTION": "林北网络专注提供高品质网络加速服务。以深海蓝的沉稳和琥珀的明亮，重塑数据流动的质感。专线优化，多端支持，按需选择套餐。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n:root {--bg-deep: #0a1929;--bg-mid: #102b45;--bg-light: #173e5e;--amber: #ffb627;--amber-soft: #f59e0b;--text-primary: #f0f6fc;--text-secondary: #a8c0d0;--text-muted: #6b8299;--card-shadow: 0 8px 24px rgba(0,0,0,0.25)}\n* {margin: 0;padding: 0;box-sizing: border-box}\nbody {background: var(--bg-deep);color: var(--text-primary);font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif;line-height: 1.7}\nmain {max-width: 900px;margin: 0 auto;padding: 0 24px}\nh1, h2, h3 {font-weight: 600;letter-spacing: -0.02em}\nh1 {font-size: clamp(28px, 4vw, 36px);margin-bottom: 8px}\nh2 {font-size: clamp(22px, 3vw, 28px);color: var(--amber);margin: 48px 0 16px}\nh3 {font-size: 18px;color: var(--text-primary);margin-bottom: 8px}\np {color: var(--text-secondary);margin-bottom: 16px;font-size: 16px}\nsection {margin-bottom: 48px}\n\n/* HERO */\n.hero {padding: 80px 0 40px;border-bottom: 1px solid var(--bg-light)}\n.hero-meta {color: var(--text-muted);font-size: 14px;letter-spacing: 0.05em;margin-bottom: 12px}\n.hero h1 {color: var(--amber)}\n.hero p {font-size: 18px;color: var(--text-primary);max-width: 700px}\n.hero-tags {margin-top: 32px;display: flex;flex-wrap: wrap;gap: 8px}\n.hero-tags a {display: inline-block;padding: 6px 14px;background: var(--bg-mid);border: 1px solid var(--bg-light);border-radius: 999px;color: var(--text-secondary);text-decoration: none;font-size: 14px;transition: all 0.2s}\n.hero-tags a:hover {border-color: var(--amber);color: var(--amber)}\n\n/* NARRATIVE */\n.narrative {padding: 40px 0;border-bottom: 1px solid var(--bg-light)}\n.narrative p {font-size: 17px;color: var(--text-secondary)}\n.narrative strong {color: var(--amber);font-weight: 600}\n\n/* PLANS */\n.plans {padding: 40px 0;border-bottom: 1px solid var(--bg-light)}\n.plan {background: var(--bg-mid);border-radius: 20px;padding: 32px;margin-bottom: 24px;box-shadow: var(--card-shadow);transition: transform 0.2s}\n.plan:hover {transform: translateY(-2px)}\n.plan:nth-child(2) {margin-left: 24px;border: 1px solid var(--amber-soft)}\n.plan:nth-child(3) {margin-left: 48px}\n.plan-header {display: flex;justify-content: space-between;align-items: flex-start;margin-bottom: 16px;flex-wrap: wrap}\n.plan-name {font-size: 22px;font-weight: 600;color: var(--text-primary)}\n.plan-badge {background: var(--amber);color: var(--bg-deep);font-size: 12px;font-weight: 600;padding: 4px 10px;border-radius: 999px}\n.plan-price {font-size: 28px;color: var(--amber);font-weight: 700;margin-bottom: 4px}\n.plan-annual {font-size: 14px;color: var(--text-muted);margin-bottom: 20px}\n.plan-features {list-style: none}\n.plan-features li {padding: 8px 0;color: var(--text-secondary);font-size: 15px;border-bottom: 1px dashed var(--bg-light)}\n.plan-features li:last-child {border-bottom: none}\n\n/* CLIENTS */\n.clients {padding: 40px 0;border-bottom: 1px solid var(--bg-light)}\n.client-card {background: var(--bg-mid);border-radius: 20px;padding: 24px;margin-bottom: 16px;box-shadow: var(--card-shadow)}\n.client-card h3 {color: var(--amber);margin-bottom: 12px}\n.client-platforms {display: flex;gap: 8px;flex-wrap: wrap;margin-top: 12px}\n.client-platforms span {background: var(--bg-deep);color: var(--text-muted);font-size: 12px;padding: 4px 10px;border-radius: 8px}\n\n/* FAQ */\n.faq {padding: 40px 0}\n.faq-group {margin-bottom: 24px}\n.faq-group h3 {color: var(--amber);font-size: 16px;margin-bottom: 12px;text-transform: uppercase;letter-spacing: 0.05em}\n.faq-item {background: var(--bg-mid);border-radius: 20px;padding: 16px 24px;margin-bottom: 8px;box-shadow: var(--card-shadow)}\n.faq-item summary {cursor: pointer;font-weight: 500;color: var(--text-primary);font-size: 15px}\n.faq-item p {margin-top: 12px;font-size: 14px;color: var(--text-secondary);margin-bottom: 0}\n\nfooter {text-align: center;padding: 32px 24px;color: var(--text-muted);font-size: 13px;border-top: 1px solid var(--bg-light)}\n\n@media (max-width: 768px) {\n  .plan:nth-child(n) {margin-left: 0}\n  .hero {padding: 40px 0 24px}\n  main {padding: 0 16px}\n}\n</style><main>\n  <section class=\"hero\">\n    <div class=\"hero-meta\">专栏 · 网络观察 · 林北网络编辑部</div>\n    <h1>林北网络：静水流深，重塑连接的尺度</h1>\n    <p>不谈虚浮的极限速度。我们关注每一次数据包的抵达，每一秒的延迟稳定。在深海蓝的沉静中，点亮一抹琥珀色的确定感。</p>\n    <nav class=\"hero-tags\">\n      <a href=\"#narrative\">设计理念</a>\n      <a href=\"#plans\">套餐方案</a>\n      <a href=\"#clients\">客户端</a>\n      <a href=\"#faq\">常见问题</a>\n    </nav>\n  </section>\n\n  <section class=\"narrative\" id=\"narrative\">\n    <h2>关于连接的几点思考</h2>\n    <p>网络加速不是玄学。它是对路由的精算，对节点的苛选，对拥堵的预判。<strong>林北网络</strong>不堆砌节点数量，而是打磨每一条线路的质量。</p>\n    <p>我们相信克制。不卖焦虑，不造概念。只提供经得起实测的带宽与延迟数据。专线就是专线，中转就是中转。明码标价，按需选择。</p>\n    <p>基础需求用基础版。重度流媒体与游戏选旗舰版。团队协作看团队版。没有华而不实的噱头，只有清晰的功能边界。</p>\n  </section>\n\n  <section class=\"plans\" id=\"plans\">\n    <h2>套餐阶梯</h2>\n    <p>从轻量到重度，逐级递进。年付更省。</p>\n\n    <article class=\"plan\">\n      <div class=\"plan-header\">\n        <span class=\"plan-name\">基础版</span>\n      </div>\n      <div class=\"plan-price\">¥15/月</div>\n      <div class=\"plan-annual\">按年付仅需 ¥150/年</div>\n      <ul class=\"plan-features\">\n        <li>每月 100GB 极速流量</li>\n        <li>支持 3 台设备同时在线</li>\n        <li>解锁基础流媒体</li>\n        <li>普通线路节点池</li>\n      </ul>\n    </article>\n\n    <article class=\"plan\">\n      <div class=\"plan-header\">\n        <span class=\"plan-name\">旗舰版</span>\n        <span class=\"plan-badge\">推荐</span>\n      </div>\n      <div class=\"plan-price\">¥35/月</div>\n      <div class=\"plan-annual\">按年付仅需 ¥350/年</div>\n      <ul class=\"plan-features\">\n        <li>每月 300GB 极速流量</li>\n        <li>支持 5 台设备同时在线</li>\n        <li>全节点原生流媒体解锁</li>\n        <li>IPLC 专线游戏加速优化</li>\n        <li>7x24 优先工单支持</li>\n      </ul>\n    </article>\n\n    <article class=\"plan\">\n      <div class=\"plan-header\">\n        <span class=\"plan-name\">团队版</span>\n      </div>\n      <div class=\"plan-price\">¥85/月</div>\n      <div class=\"plan-annual\">按年付仅需 ¥850/年</div>\n      <ul class=\"plan-features\">\n        <li>每月 1000GB 极速流量</li>\n        <li>支持 20 台设备同时在线</li>\n        <li>VIP 专属高带宽节点</li>\n        <li>支持企业定制路由</li>\n        <li>专属客户经理服务</li>\n      </ul>\n    </article>\n  </section>\n\n  <section class=\"clients\" id=\"clients\">\n    <h2>使用方式</h2>\n    <p>林北网络支持主流客户端接入。无需下载专属软件。</p>\n\n    <article class=\"client-card\">\n      <h3>通用客户端</h3>\n      <p>支持标准协议接入。使用 Clash、V2Ray、Shadowrocket 等主流客户端导入订阅即可。配置文档在用户后台获取。</p>\n      <div class=\"client-platforms\">\n        <span>Windows</span>\n        <span>macOS</span>\n        <span>Linux</span>\n      </div>\n    </article>\n\n    <article class=\"client-card\">\n      <h3>移动端</h3>\n      <p>iOS 与 Android 平台均可使用对应客户端。扫码导入或手动配置皆可。支持后台一键更新订阅。</p>\n      <div class=\"client-platforms\">\n        <span>iOS</span>\n        <span>Android</span>\n      </div>\n    </article>\n\n    <article class=\"client-card\">\n      <h3>路由器与网关</h3>\n      <p>支持 OpenWrt、软路由等平台的透明代理配置。全屋设备无缝接入。需具备一定网络基础。</p>\n      <div class=\"client-platforms\">\n        <span>OpenWrt</span>\n        <span>软路由</span>\n      </div>\n    </article>\n  </section>\n\n  <section class=\"faq\" id=\"faq\">\n    <h2>常见问题</h2>\n\n    <div class=\"faq-group\">\n      <h3>账户与订阅</h3>\n      <details class=\"faq-item\">\n        <summary>套餐流量是按自然月重置吗？</summary>\n        <p>是的。每月购买日对应日期重置流量。例如每月5日订阅，则次月5日重置。年付套餐同样按月循环。</p>\n      </details>\n      <details class=\"faq-item\">\n        <summary>如何升级或降级套餐？</summary>\n        <p>在用户后台提交工单即可。补差价升级即时生效。降级在下一计费周期生效。</p>\n      </details>\n    </div>\n\n    <div class=\"faq-group\">\n      <h3>设备与兼容</h3>\n      <details class=\"faq-item\">\n        <summary>一台设备能同时连多个节点吗？</summary>\n        <p>不能。单台设备同一时间仅保持一个节点连接。但套餐内支持的设备数量可各自连接不同节点。</p>\n      </details>\n      <details class=\"faq-item\">\n        <summary>支持哪些协议？</summary>\n        <p>支持 Shadowsocks、VMess、Trojan 等主流协议。具体节点支持的协议在客户端订阅列表中标注。</p>\n      </details>\n    </div>\n\n    <div class=\"faq-group\">\n      <h3>支付与售后</h3>\n      <details class=\"faq-item\">\n        <summary>支持哪些支付方式？</summary>\n        <p>支持支付宝、微信支付及部分加密货币。具体以结算页面显示为准。</p>\n      </details>\n      <details class=\"faq-item\">\n        <summary>可以退款吗？</summary>\n        <p>套餐激活使用后不支持退款。未使用的首购套餐可在7日内申请全额退款。</p>\n      </details>\n    </div>\n  </section>\n</main>\n<footer>\n  © 林北网络 · 以沉稳应对喧嚣\n</footer>",
+          "hash": "529f2d36233e2404eb1c86c55b564099169ed73e49beebe2412e8e2f0db4a174",
+          "seo": {
+            "title": "林北网络 - 静水流深，重塑连接的尺度",
+            "keywords": "林北网络,网络加速,IPLC专线,流媒体解锁,网络安全",
+            "description": "林北网络专注提供高品质网络加速服务。以深海蓝的沉稳和琥珀的明亮，重塑数据流动的质感。专线优化，多端支持，按需选择套餐。"
+          },
+          "provider": "grok",
+          "model": "glm-5.3",
+          "design": {
+            "no": "8252",
+            "hero": "5 长文叙事开篇，像专栏文章",
+            "palette": "3 深海蓝配琥珀",
+            "nav": "3 首屏内嵌锚点标签",
+            "card": "3 大圆角软阴影",
+            "plans_view": "3 阶梯式递进排列",
+            "faq_view": "3 按主题分组",
+            "tone": "3 简洁利落的短句",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "kyuqnne.cn",
+    "host": "p-8b60339e7d.kyuqnne.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "9d73f8f474563b84f8275ea8a1215118f1f1041113c5e94a931a59d1f279875c",
+    "sitemap.xml": "946a8ef2597a92b13d073299929ad6e3917ae306a87c2754dc027de9cf1375aa",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "d5607c094adefc1b2ce15e23789240a97d101e32893e4a1bc1cebfcf6b2b54b1",
+    "robots.txt": "1fc2ff620e29b58009c56730d9571afddf364ef4ea9f5bc4cff8846ea3805aeb",
+    "6da5ab8c5915b1723ea9c5b386476bb2.txt": "ca01026b042d4f522681f0fc7aa8a607726211421e9125d5fa1f96900cb3c852"
+  },
+  "revision": "b20296199d0b8054fe182e4cc968c69e73b179cd8e3eea089ea39bdc6bc8eeb1"
+}
